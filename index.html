@@ -281,10 +281,15 @@ footer{text-align:center;font-size:.85rem;opacity:.7;margin-top:2rem;}
     <button class="primary" onclick="alert('Premium upgrade coming soon!')">Go Premium</button>
   </div>
 
-  <!-- ADVERT BOX -->
+  <!-- ADVERT BOX (Adsterra) -->
   <div class="card" style="background:#fff; border:2px dashed #cbd5e1; color:#0f172a;">
     <h3>Advertisement</h3>
-    <p>Your Ad Here</p>
+    <script
+      async="async"
+      data-cfasync="false"
+      src="https://pl28263719.effectivegatecpm.com/8abb6adc629bf68a07057f5ec27f052a/invoke.js"
+    ></script>
+    <div id="container-8abb6adc629bf68a07057f5ec27f052a"></div>
   </div>
 
   <!-- Profile Card -->
@@ -381,12 +386,19 @@ function calculateGPA(){
   sendPushNotification(parseFloat(gpa));
   return {gpa:parseFloat(gpa),units:totalUnits,note:document.getElementById('semesterNote').value};
 }
-function checkAchievements(gpa){ achievementsDiv.innerHTML=''; if(gpa>=4.5){ achievementsDiv.innerHTML='<span class="achievement">Excellent GPA!</span>'; } else if(gpa>=3.5){ achievementsDiv.innerHTML='<span class="achievement">Good GPA!</span>'; } }
+function checkAchievements(gpa){ 
+  achievementsDiv.innerHTML=''; 
+  if(gpa>=4.5){ 
+    achievementsDiv.innerHTML='<span class="achievement">Excellent GPA!</span>'; 
+  } else if(gpa>=3.5){ 
+    achievementsDiv.innerHTML='<span class="achievement">Good GPA!</span>'; 
+  } 
+}
 
 // --- SEMESTERS ---
 const historyDiv=document.getElementById('history');
 const cgpaDiv=document.getElementById('cgpa');
-// --- SEMESTERS CONTINUED ---
+
 function saveSemester(){
   const data=calculateGPA(); 
   if(!data) return;
@@ -468,4 +480,4 @@ addCourse();
 loadHistory();
 </script>
 </body>
-</html>
+  </html>
